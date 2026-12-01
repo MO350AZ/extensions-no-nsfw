@@ -4,6 +4,8 @@ Safe NSFW-filtered extension repository for Mihon, Tachimanga, Tachiyomi, and ot
 ![Auto Update](https://img.shields.io/github/actions/workflow/status/MO350AZ/extensions-no-nsfw/filter.yml?branch=repo&style=for-the-badge&label=Auto%20Update)
 ![NSFW Free](https://img.shields.io/badge/NSFW-Free-success?style=for-the-badge)
 ![Auto Sync](https://img.shields.io/badge/Auto%20Sync-Every%2030%20Minutes-blue?style=for-the-badge)
+![Standard Extensions](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FMO350AZ%2Fextensions-no-nsfw%2Frepo%2Fstats.json&query=%24.standard&label=Standard%20Extensions&color=success&style=for-the-badge)
+![Strict Extensions](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FMO350AZ%2Fextensions-no-nsfw%2Frepo%2Fstats.json&query=%24.strict&label=Strict%20Extensions&color=blue&style=for-the-badge)
 
 # 📚 Extensions No NSFW for Mihon & Tachimanga
 
