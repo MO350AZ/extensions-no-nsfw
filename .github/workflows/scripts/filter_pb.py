@@ -141,7 +141,11 @@ stats = {
 (REPO_DIR / "stats.json").write_text(
     json.dumps(stats, indent=2), encoding="utf-8"
 )
+if std_count == 0 or strict_count == 0:
+    raise SystemExit("Safety stop: filtered extension list is empty!")
 
+if total_before - std_count == 0:
+    raise SystemExit("Safety stop: 0 NSFW extensions removed — upstream schema may have changed!")
 print(f"Total upstream   : {total_before}")
 print(f"Standard (noNSFW): {std_count} (removed {total_before - std_count})")
 print(f"Strict (safeOnly): {strict_count} (removed {total_before - strict_count})")
