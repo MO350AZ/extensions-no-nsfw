@@ -1,4 +1,4 @@
-Safe NSFW-filtered extension repository for Mihon, Tachimanga, Tachiyomi and other compatible manga reader applications.
+Safe NSFW-filtered extension repository for Mihon, Tachimanga, Tachiyomi, and other compatible manga reader applications.
 
 ![Last Commit](https://img.shields.io/github/last-commit/MO350AZ/extensions-no-nsfw/repo?style=for-the-badge&label=Last%20Update)
 ![Auto Update](https://img.shields.io/github/actions/workflow/status/MO350AZ/extensions-no-nsfw/filter.yml?branch=repo&style=for-the-badge&label=Auto%20Update)
@@ -9,9 +9,18 @@ Safe NSFW-filtered extension repository for Mihon, Tachimanga, Tachiyomi and oth
 
 ### Safe Extensions Repository for Mihon & Compatible Apps
 
-A filtered extension repository for Mihon-compatible applications that automatically excludes extensions marked as  **NSFW (+18) ** while staying synchronized with the official  **Keiyoushi ** repository.
+A filtered extension repository for Mihon-compatible applications that automatically excludes extensions marked as **NSFW (+18)** while staying synchronized with the official **Keiyoushi** repository—available in both **Standard** and **Strict** editions.
 
-مستودع إضافات مفلتر يستبعد تلقائيًا الإضافات المصنفة **(+18)**، مع المزامنة المستمرة مع مستودع **Keiyoushi** الرسمي، دون تعديل ملفات الإضافات الأصلية أو الشيفرة المصدرية.
+مستودع إضافات مفلتر يستبعد تلقائيًا الإضافات المصنفة **(+18)**، مع المزامنة المستمرة مع مستودع **Keiyoushi** الرسمي، دون تعديل ملفات الإضافات الأصلية أو الشيفرة المصدرية—ومتوفر بنسختين: **العادية (Standard)** و**الصارمة (Strict)**.
+
+---
+
+# 🛡️ Available Editions | النسخ المتوفرة
+
+| Edition / النسخة | What's Filtered / ما يتم استبعاده | Best For / الأنسب لـ |
+| :--- | :--- | :--- |
+| **Standard (Default)**<br>النسخة العادية (الافتراضية) | Removes **NSFW-only** extensions (`CONTENT_WARNING_NSFW`). Keeps general/mixed sources like MangaDex.<br>تستبعد الإضافات الإباحية الصرفة فقط وتبقي المصادر العامة/المختلطة مثل MangaDex. | Most users who want adult-only sites removed without losing major manga sources.<br>أغلب المستخدمين لإزالة المواقع الإباحية دون خسارة المصادر الكبرى. |
+| **Strict**<br>النسخة الصارمة | Removes **both NSFW and Mixed** extensions (`CONTENT_WARNING_NSFW` + `CONTENT_WARNING_MIXED`).<br>تستبعد الإضافات المصنفة **NSFW** والمصادر المختلطة **Mixed** معًا. | Users who want a strictly safe-only list with zero mixed sources.<br>من يريد قائمة آمنة بالكامل بدون أي مصادر مختلطة. |
 
 ---
 
@@ -22,7 +31,7 @@ This repository is compatible with applications that support **Mihon / Keiyoushi
 هذا المستودع متوافق مع التطبيقات التي تدعم مستودعات إضافات **Mihon / Keiyoushi**.
 
 | Application | Platform | Official Website |
-|-------------|----------|------------------|
+| :--- | :--- | :--- |
 | **Mihon** ⭐ Recommended for Android | Android | https://mihon.app |
 | **Tachimanga** ⭐ Recommended for iPhone / iPad / Mac | iOS / iPadOS / macOS | https://tachimanga.app |
 | **Suwayomi** | Windows / Linux / macOS | https://suwayomi.com |
@@ -39,38 +48,55 @@ This repository is compatible with applications that support **Mihon / Keiyoushi
 > **Note:** Tachiyomi is no longer actively maintained, but older installations may still work with this repository.
 >
 > **ملاحظة:** توقف تطوير Tachiyomi رسميًا، لكن قد تستمر بعض النسخ القديمة في العمل مع هذا المستودع.
+
 ---
 
 # 🔗 Repository URLs | روابط المستودع
 
-## ✅ Recommended Repository
-
-Add the following URL inside your application:
+Add your preferred URL inside your application via:
 
 **Settings → Browse → Extension Repositories → Add**
 
-أضف الرابط التالي داخل التطبيق من خلال:
+أضف الرابط المناسب لك داخل التطبيق من خلال:
 
 **Settings → Browse → Extension Repositories → Add**
-### ⭐ Recommended (Modern Apps)
+
+## ✅ Standard Edition (Recommended) | النسخة العادية (موصى بها)
+
+### ⭐ Modern Apps (`repo.json`)
 ```text
 https://raw.githubusercontent.com/MO350AZ/extensions-no-nsfw/repo/repo.json
 ```
 
----
-
-## 📦 Raw Protobuf Index
-
+### 📦 Raw Protobuf Index (`index.pb`)
 ```text
 https://raw.githubusercontent.com/MO350AZ/extensions-no-nsfw/repo/index.pb
 ```
 
----
-
-## 📄 Legacy JSON Index
-For older applications that do not support repo.json / index.pb
+### 📄 Legacy JSON Index (`index.min.json`)
+*For older applications or Mihon v1 repo setups:*
 ```text
 https://raw.githubusercontent.com/MO350AZ/extensions-no-nsfw/repo/index.min.json
+```
+
+---
+
+## 🔒 Strict Edition (No NSFW & No Mixed) | النسخة الصارمة
+
+### ⭐ Modern Apps (`repo.json`)
+```text
+https://raw.githubusercontent.com/MO350AZ/extensions-no-nsfw/repo/strict/repo.json
+```
+
+### 📦 Raw Protobuf Index (`index.pb`)
+```text
+https://raw.githubusercontent.com/MO350AZ/extensions-no-nsfw/repo/strict/index.pb
+```
+
+### 📄 Legacy JSON Index (`index.min.json`)
+*For older applications or Mihon v1 repo setups:*
+```text
+https://raw.githubusercontent.com/MO350AZ/extensions-no-nsfw/repo/strict/index.min.json
 ```
 
 ---
@@ -79,15 +105,15 @@ https://raw.githubusercontent.com/MO350AZ/extensions-no-nsfw/repo/index.min.json
 
 ### English
 
-* ✅ Automatically removes all **NSFW (+18)** extensions.
-* ✅ Keeps the original extension packages and metadata.
+* ✅ Automatically removes **NSFW (+18)** extensions (plus **Mixed** sources in the **Strict** edition).
+* ✅ Keeps the original extension packages and metadata untouched.
 * ✅ Does **NOT** modify APK files or source code.
 * ✅ Automatically synchronized with the official repository.
 * ✅ Updated every **30 minutes**.
 
 ### العربية
 
-* ✅ استبعاد تلقائي لجميع الإضافات المصنفة **(+18)**.
+* ✅ استبعاد تلقائي لجميع الإضافات المصنفة **(+18)** (مع استبعاد المصادر المختلطة **Mixed** في النسخة الصارمة **Strict**).
 * ✅ الحفاظ على ملفات الإضافات وبياناتها الأصلية دون تعديل.
 * ✅ لا يتم تعديل ملفات **APK** أو الشيفرة المصدرية.
 * ✅ مزامنة تلقائية مع المستودع الرسمي.
@@ -101,25 +127,25 @@ This repository synchronizes with the official **Keiyoushi** repository every **
 
 * New extensions are added automatically.
 * Existing extensions are updated automatically.
-* NSFW extensions are excluded automatically.
+* NSFW (and Mixed in Strict) extensions are excluded automatically.
 
 يتم تحديث المستودع تلقائيًا كل **30 دقيقة**.
 
 * إضافة الإضافات الجديدة تلقائيًا.
 * تحديث الإضافات الحالية تلقائيًا.
-* استبعاد الإضافات المصنفة **(+18)** تلقائيًا.
+* استبعاد الإضافات المصنفة **(+18)** (والمختلطة في النسخة الصارمة) تلقائيًا.
 
 ---
 
 # 📖 Original Source | المصدر الأصلي
 
-Official Keiyoushi Extensions Repository
+Official Keiyoushi Extensions Repository:
 
 https://github.com/keiyoushi/extensions
 
-This project automatically generates a filtered index from the official repository while keeping the original extension packages untouched.
+This project automatically generates filtered indexes from the official repository while keeping the original extension packages untouched.
 
-يعتمد هذا المشروع على المزامنة مع مستودع **Keiyoushi** الرسمي، ثم إنشاء فهرس مفلتر يستبعد الإضافات المصنفة **(+18)** دون تعديل ملفات الإضافات الأصلية.
+يعتمد هذا المشروع على المزامنة مع مستودع **Keiyoushi** الرسمي، ثم إنشاء فهارس مفلترة تستبعد الإضافات المصنفة **(+18)** دون تعديل ملفات الإضافات الأصلية.
 
 ---
 
@@ -127,11 +153,11 @@ This project automatically generates a filtered index from the official reposito
 
 All extension packages, icons, names, metadata, and intellectual property belong to their respective owners.
 
-This repository only provides an automatically generated filtered index and **does not modify, rebuild, or redistribute** extension packages.
+This repository only provides automatically generated filtered indexes and **does not modify, rebuild, or redistribute** extension packages.
 
 جميع ملفات الإضافات والأيقونات والأسماء والبيانات الوصفية وحقوق الملكية الفكرية تعود إلى أصحابها الأصليين.
 
-يقتصر دور هذا المشروع على إنشاء فهرس مفلتر فقط، ولا يقوم بتعديل أو إعادة بناء أو إعادة توزيع ملفات الإضافات.
+يقتصر دور هذا المشروع على إنشاء فهارس مفلترة فقط، ولا يقوم بتعديل أو إعادة بناء أو إعادة توزيع ملفات الإضافات.
 
 ---
 
