@@ -131,6 +131,16 @@ strict_count = write_variant(
     repo_name="Extensions No NSFW (Strict)",
     index_v2_url=f"{BASE_RAW_URL}/strict/index.pb",
 )
+stats = {
+    "total": total_before,
+    "standard": std_count,
+    "strict": strict_count,
+    "removed_standard": total_before - std_count,
+    "removed_strict": total_before - strict_count,
+}
+(REPO_DIR / "stats.json").write_text(
+    json.dumps(stats, indent=2), encoding="utf-8"
+)
 
 print(f"Total upstream   : {total_before}")
 print(f"Standard (noNSFW): {std_count} (removed {total_before - std_count})")
