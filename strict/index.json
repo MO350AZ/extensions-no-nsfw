@@ -3241,13 +3241,13 @@
         "name": "MangaSpark",
         "packageName": "eu.kanade.tachiyomi.extension.ar.mangaspark",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0793b1b/tachiyomi-ar.mangaspark-v1.6.70.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/df27a07/tachiyomi-ar.mangaspark-v1.6.71.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/mangaspark/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0793b1b/tachiyomi-ar.mangaspark-v1.6.70.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/df27a07/tachiyomi-ar.mangaspark-v1.6.71.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106070",
-        "versionName": "1.6.70",
+        "versionCode": "106071",
+        "versionName": "1.6.71",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3885,27 +3885,6 @@
             "name": "BrainRotComics",
             "language": "en",
             "homeUrl": "https://brainrotcomics.com"
-          }
-        ]
-      },
-      {
-        "name": "Asmodeus Scans",
-        "packageName": "eu.kanade.tachiyomi.extension.en.asmotoon",
-        "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/5582de7/tachiyomi-en.asmotoon-v1.6.33.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/asmotoon/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/5582de7/tachiyomi-en.asmotoon-v1.6.33.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106033",
-        "versionName": "1.6.33",
-        "contentWarning": "CONTENT_WARNING_SAFE",
-        "sources": [
-          {
-            "id": "2076371496779298312",
-            "name": "Asmodeus Scans",
-            "language": "en",
-            "homeUrl": "https://asmotoon.com"
           }
         ]
       },
@@ -4753,13 +4732,13 @@
         "name": "Grim Scans",
         "packageName": "eu.kanade.tachiyomi.extension.en.grimscans",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/5582de7/tachiyomi-en.grimscans-v1.6.27.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/df27a07/tachiyomi-en.grimscans-v1.6.28.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/grimscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/5582de7/tachiyomi-en.grimscans-v1.6.27.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/df27a07/tachiyomi-en.grimscans-v1.6.28.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106027",
-        "versionName": "1.6.27",
+        "versionCode": "106028",
+        "versionName": "1.6.28",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -5110,13 +5089,13 @@
         "name": "Kewn Scans",
         "packageName": "eu.kanade.tachiyomi.extension.en.kewnscans",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/5582de7/tachiyomi-en.kewnscans-v1.6.28.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/df27a07/tachiyomi-en.kewnscans-v1.6.29.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/kewnscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/5582de7/tachiyomi-en.kewnscans-v1.6.28.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/df27a07/tachiyomi-en.kewnscans-v1.6.29.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106028",
-        "versionName": "1.6.28",
+        "versionCode": "106029",
+        "versionName": "1.6.29",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -5845,13 +5824,13 @@
         "name": "MeiToon",
         "packageName": "eu.kanade.tachiyomi.extension.en.meitoon",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/5582de7/tachiyomi-en.meitoon-v1.6.27.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/df27a07/tachiyomi-en.meitoon-v1.6.28.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/meitoon/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/5582de7/tachiyomi-en.meitoon-v1.6.27.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/df27a07/tachiyomi-en.meitoon-v1.6.28.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106027",
-        "versionName": "1.6.27",
+        "versionCode": "106028",
+        "versionName": "1.6.28",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -5859,27 +5838,6 @@
             "name": "MeiToon",
             "language": "en",
             "homeUrl": "https://meitoon.org"
-          }
-        ]
-      },
-      {
-        "name": "Mist Scans",
-        "packageName": "eu.kanade.tachiyomi.extension.en.mistscans",
-        "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/5582de7/tachiyomi-en.mistscans-v1.6.31.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/mistscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/5582de7/tachiyomi-en.mistscans-v1.6.31.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106031",
-        "versionName": "1.6.31",
-        "contentWarning": "CONTENT_WARNING_SAFE",
-        "sources": [
-          {
-            "id": "5732165121603348598",
-            "name": "Mist Scans",
-            "language": "en",
-            "homeUrl": "https://mistscans.to"
           }
         ]
       },
@@ -6013,13 +5971,13 @@
         "name": "Nyanu Kafe",
         "packageName": "eu.kanade.tachiyomi.extension.en.nyanukafe",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/5582de7/tachiyomi-en.nyanukafe-v1.6.28.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/df27a07/tachiyomi-en.nyanukafe-v1.6.30.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/nyanukafe/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/5582de7/tachiyomi-en.nyanukafe-v1.6.28.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/df27a07/tachiyomi-en.nyanukafe-v1.6.30.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106028",
-        "versionName": "1.6.28",
+        "versionCode": "106030",
+        "versionName": "1.6.30",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -6790,13 +6748,13 @@
         "name": "RitharScans",
         "packageName": "eu.kanade.tachiyomi.extension.en.ritharscans",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/5582de7/tachiyomi-en.ritharscans-v1.6.33.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/df27a07/tachiyomi-en.ritharscans-v1.6.35.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/ritharscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/5582de7/tachiyomi-en.ritharscans-v1.6.33.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/df27a07/tachiyomi-en.ritharscans-v1.6.35.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106033",
-        "versionName": "1.6.33",
+        "versionCode": "106035",
+        "versionName": "1.6.35",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -7021,13 +6979,13 @@
         "name": "Siren Scans",
         "packageName": "eu.kanade.tachiyomi.extension.en.sirenscans",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/5582de7/tachiyomi-en.sirenscans-v1.6.31.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/df27a07/tachiyomi-en.sirenscans-v1.6.32.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/sirenscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/5582de7/tachiyomi-en.sirenscans-v1.6.31.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/df27a07/tachiyomi-en.sirenscans-v1.6.32.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106031",
-        "versionName": "1.6.31",
+        "versionCode": "106032",
+        "versionName": "1.6.32",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -7147,13 +7105,13 @@
         "name": "Genz Toons",
         "packageName": "eu.kanade.tachiyomi.extension.en.suryascans",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/5582de7/tachiyomi-en.suryascans-v1.6.61.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/df27a07/tachiyomi-en.suryascans-v1.6.62.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/genztoons/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/5582de7/tachiyomi-en.suryascans-v1.6.61.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/df27a07/tachiyomi-en.suryascans-v1.6.62.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106061",
-        "versionName": "1.6.61",
+        "versionCode": "106062",
+        "versionName": "1.6.62",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -7392,27 +7350,6 @@
             "name": "Thunder Scans",
             "language": "en",
             "homeUrl": "https://en-thunderscans.com"
-          }
-        ]
-      },
-      {
-        "name": "TimelessToons",
-        "packageName": "eu.kanade.tachiyomi.extension.en.timelesstoons",
-        "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/5582de7/tachiyomi-en.timelesstoons-v1.6.28.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/timelesstoons/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/5582de7/tachiyomi-en.timelesstoons-v1.6.28.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106028",
-        "versionName": "1.6.28",
-        "contentWarning": "CONTENT_WARNING_SAFE",
-        "sources": [
-          {
-            "id": "9063123408669132087",
-            "name": "TimelessToons",
-            "language": "en",
-            "homeUrl": "https://timelesstoons.org"
           }
         ]
       },
@@ -7657,13 +7594,13 @@
         "name": "Writer Scans",
         "packageName": "eu.kanade.tachiyomi.extension.en.writerscans",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/5582de7/tachiyomi-en.writerscans-v1.6.27.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/df27a07/tachiyomi-en.writerscans-v1.6.28.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/writerscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/5582de7/tachiyomi-en.writerscans-v1.6.27.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/df27a07/tachiyomi-en.writerscans-v1.6.28.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106027",
-        "versionName": "1.6.27",
+        "versionCode": "106028",
+        "versionName": "1.6.28",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -9127,13 +9064,13 @@
         "name": "Ainz Scans ID",
         "packageName": "eu.kanade.tachiyomi.extension.id.ainzscansid",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0793b1b/tachiyomi-id.ainzscansid-v1.6.7.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/df27a07/tachiyomi-id.ainzscansid-v1.6.8.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/ainzscansid/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0793b1b/tachiyomi-id.ainzscansid-v1.6.7.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/df27a07/tachiyomi-id.ainzscansid-v1.6.8.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106007",
-        "versionName": "1.6.7",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -9740,13 +9677,13 @@
         "name": "Soul Scans",
         "packageName": "eu.kanade.tachiyomi.extension.id.soulscans",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0793b1b/tachiyomi-id.soulscans-v1.6.9.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/df27a07/tachiyomi-id.soulscans-v1.6.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/soulscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0793b1b/tachiyomi-id.soulscans-v1.6.9.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/df27a07/tachiyomi-id.soulscans-v1.6.10.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106009",
-        "versionName": "1.6.9",
+        "versionCode": "106010",
+        "versionName": "1.6.10",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -10920,13 +10857,13 @@
         "name": "Magazine Pocket",
         "packageName": "eu.kanade.tachiyomi.extension.ja.magazinepocket",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-2/tachiyomi-ja.magazinepocket-v1.6.3.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/df27a07/tachiyomi-ja.magazinepocket-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/magazinepocket/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-2/tachiyomi-ja.magazinepocket-v1.6.3.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/df27a07/tachiyomi-ja.magazinepocket-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
