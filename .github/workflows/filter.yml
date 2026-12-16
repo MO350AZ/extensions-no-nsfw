@@ -15,6 +15,7 @@ concurrency:
 jobs:
   update_filter:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     steps:
       - name: Checkout current repo
@@ -30,7 +31,11 @@ jobs:
 
       - name: Update selected files from upstream (sync)
         run: |
-          git checkout upstream/repo -- index.html index.json index.min.json index.pb repo.json
+          for f in index.html index.json index.min.json index.pb repo.json release-assets.json; do
+            if git cat-file -e "upstream/repo:$f" 2>/dev/null; then
+              git checkout upstream/repo -- "$f"
+            fi
+          done
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -39,21 +44,31 @@ jobs:
 
       - name: Install dependencies
         run: |
-          pip install "protobuf>=7.35.1,<8"
+          pip install "protobuf==7.35.1"
 
       - name: Filter extensions (Standard & Strict)
         run: |
           python .github/workflows/scripts/filter_pb.py
+
+      - name: Sanity check filtered output
+        run: |
+          test -s index.pb
+          test -s index.json
+          python -c "import json; data = json.load(open('index.json', encoding='utf-8')); assert len(data) > 50, f'Too few entries: {len(data)}'"
 
       - name: Commit & push changes
         run: |
           set -e
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html index.json index.min.json index.pb repo.json stats.json strict/ 
+          for f in index.html index.json index.min.json index.pb repo.json release-assets.json stats.json strict/; do
+            if [ -e "$f" ]; then
+              git add "$f"
+            fi
+          done
           if git diff --cached --quiet; then
             echo "No changes to commit."
             exit 0
           fi
           git commit -m "Update extensions & filter NSFW (standard + strict)"
-          git push
+          git push origin HEAD:${{ github.ref_name }}
