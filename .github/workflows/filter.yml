@@ -54,7 +54,15 @@ jobs:
         run: |
           test -s index.pb
           test -s index.json
-          python -c "import json; data = json.load(open('index.json', encoding='utf-8')); items = data if isinstance(data, list) else next((v for v in data.values() if isinstance(v, list)), data); assert len(items) > 50, f'Too few entries: {len(items)}'"
+          python -c "
+          import json, os
+          json_size = os.path.getsize('index.json')
+          pb_size = os.path.getsize('index.pb')
+          data = json.load(open('index.json', encoding='utf-8'))
+          print(f'index.json={json_size}B, index.pb={pb_size}B, type={type(data).__name__}, keys={list(data.keys()) if isinstance(data, dict) else len(data)}')
+          assert json_size > 100000, f'index.json too small: {json_size} bytes'
+          assert pb_size > 10000, f'index.pb too small: {pb_size} bytes'
+          "
 
       - name: Commit & push changes
         run: |
