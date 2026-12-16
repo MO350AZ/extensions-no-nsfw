@@ -54,7 +54,7 @@ jobs:
         run: |
           test -s index.pb
           test -s index.json
-          python -c "import json; data = json.load(open('index.json', encoding='utf-8')); assert len(data) > 50, f'Too few entries: {len(data)}'"
+          python -c "import json; data = json.load(open('index.json', encoding='utf-8')); items = data if isinstance(data, list) else next((v for v in data.values() if isinstance(v, list)), data); assert len(items) > 50, f'Too few entries: {len(items)}'"
 
       - name: Commit & push changes
         run: |
