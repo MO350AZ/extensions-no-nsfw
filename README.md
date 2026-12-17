@@ -3,7 +3,7 @@ Safe NSFW-filtered extension repository for Mihon, Tachimanga, Tachiyomi, and ot
 ![Last Commit](https://img.shields.io/github/last-commit/MO350AZ/extensions-no-nsfw/repo?style=for-the-badge&label=Last%20Update)
 ![Auto Update](https://img.shields.io/github/actions/workflow/status/MO350AZ/extensions-no-nsfw/filter.yml?branch=repo&style=for-the-badge&label=Auto%20Update)
 ![NSFW Free](https://img.shields.io/badge/NSFW-Free-success?style=for-the-badge)
-![Auto Sync](https://img.shields.io/badge/Auto%20Sync-Every%2030%20Minutes-blue?style=for-the-badge)
+![Auto Sync](https://img.shields.io/badge/Auto%20Sync-Hourly-blue?style=for-the-badge)
 ![Standard Extensions](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FMO350AZ%2Fextensions-no-nsfw%2Frepo%2Fstats.json&query=%24.standard&label=Standard%20Extensions&color=success&style=for-the-badge)
 ![Strict Extensions](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FMO350AZ%2Fextensions-no-nsfw%2Frepo%2Fstats.json&query=%24.strict&label=Strict%20Extensions&color=blue&style=for-the-badge)
 
@@ -75,8 +75,8 @@ https://raw.githubusercontent.com/MO350AZ/extensions-no-nsfw/repo/repo.json
 https://raw.githubusercontent.com/MO350AZ/extensions-no-nsfw/repo/index.pb
 ```
 
-### 📄 Legacy JSON Index (`index.min.json`)
-*For older applications or Mihon v1 repo setups:*
+### 📄 Minified v2 JSON Index (`index.min.json`)
+*Minified copy of the v2 JSON index (not legacy Mihon v1 format):*
 ```text
 https://raw.githubusercontent.com/MO350AZ/extensions-no-nsfw/repo/index.min.json
 ```
@@ -95,8 +95,8 @@ https://raw.githubusercontent.com/MO350AZ/extensions-no-nsfw/repo/strict/repo.js
 https://raw.githubusercontent.com/MO350AZ/extensions-no-nsfw/repo/strict/index.pb
 ```
 
-### 📄 Legacy JSON Index (`index.min.json`)
-*For older applications or Mihon v1 repo setups:*
+### 📄 Minified v2 JSON Index (`index.min.json`)
+*Minified copy of the v2 JSON index (not legacy Mihon v1 format):*
 ```text
 https://raw.githubusercontent.com/MO350AZ/extensions-no-nsfw/repo/strict/index.min.json
 ```
@@ -107,31 +107,31 @@ https://raw.githubusercontent.com/MO350AZ/extensions-no-nsfw/repo/strict/index.m
 
 ### English
 
-* ✅ Automatically removes **NSFW (+18)** extensions (plus **Mixed** sources in the **Strict** edition).
-* ✅ Keeps the original extension packages and metadata untouched.
+* ✅ Uses strict **allowlist** filtering (`CONTENT_WARNING_SAFE` + `CONTENT_WARNING_MIXED` in Standard; `CONTENT_WARNING_SAFE` only in Strict), automatically dropping NSFW and any unknown classifications.
+* ✅ Keeps the original extension packages and metadata untouched, and excludes `release-assets.json`.
 * ✅ Does **NOT** modify APK files or source code.
 * ✅ Automatically synchronized with the official repository.
-* ✅ Updated every **30 minutes**.
+* ✅ Updated **hourly**.
 
 ### العربية
 
-* ✅ استبعاد تلقائي لجميع الإضافات المصنفة **(+18)** (مع استبعاد المصادر المختلطة **Mixed** في النسخة الصارمة **Strict**).
-* ✅ الحفاظ على ملفات الإضافات وبياناتها الأصلية دون تعديل.
+* ✅ استبعاد تلقائي لجميع الإضافات المصنفة **(+18)** عبر قائمة سماح صارمة (**Allowlist**): تبقي `SAFE` و`MIXED` في النسخة العادية و`SAFE` فقط في النسخة الصارمة، وتستبعد تلقائيًا أي تصنيف إباحي أو غير معروف.
+* ✅ الحفاظ على ملفات الإضافات وبياناتها الأصلية دون تعديل، مع استبعاد ملف `release-assets.json`.
 * ✅ لا يتم تعديل ملفات **APK** أو الشيفرة المصدرية.
 * ✅ مزامنة تلقائية مع المستودع الرسمي.
-* ✅ تحديث تلقائي كل **30 دقيقة**.
+* ✅ تحديث تلقائي **كل ساعة**.
 
 ---
 
 # 🔄 Automatic Updates | التحديثات التلقائية
 
-This repository synchronizes with the official **Keiyoushi** repository every **30 minutes**.
+This repository synchronizes with the official **Keiyoushi** repository **hourly**.
 
 * New extensions are added automatically.
 * Existing extensions are updated automatically.
 * NSFW (and Mixed in Strict) extensions are excluded automatically.
 
-يتم تحديث المستودع تلقائيًا كل **30 دقيقة**.
+يتم تحديث المستودع تلقائيًا **كل ساعة**.
 
 * إضافة الإضافات الجديدة تلقائيًا.
 * تحديث الإضافات الحالية تلقائيًا.

@@ -14,59 +14,79 @@ STRICT_DIR.mkdir(exist_ok=True)
 BASE_RAW_URL = "https://raw.githubusercontent.com/MO350AZ/extensions-no-nsfw/repo"
 SIGNING_KEY = "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
 
+ALLOWED_STANDARD = {
+    index_pb2.CONTENT_WARNING_SAFE,
+    index_pb2.CONTENT_WARNING_MIXED,
+}
+ALLOWED_STRICT = {
+    index_pb2.CONTENT_WARNING_SAFE,
+}
+
 
 def write_variant(
     out_dir: Path,
     base_index: index_pb2.Index,
-    raw_json,
-    excluded_warnings: set,
+    allowed_warnings: set[int],
     repo_name: str,
+    badge_label: str,
     index_v2_url: str,
 ) -> int:
     variant = index_pb2.Index()
     variant.CopyFrom(base_index)
 
+    variant.name = repo_name
+    variant.badgeLabel = badge_label
+
     filtered = [
         ext
         for ext in variant.extensionList.extensions
-        if ext.contentWarning not in excluded_warnings
+        if ext.contentWarning in allowed_warnings
     ]
     allowed_pkgs = {ext.packageName for ext in filtered}
 
     del variant.extensionList.extensions[:]
     variant.extensionList.extensions.extend(filtered)
 
-    # 1. index.pb (mtime=0 يمنع الكوميتات الوهمية كل 30 دقيقة)
-    (out_dir / "index.pb").write_bytes(
+    # 1. index.pb (mtime=0 prevents spurious diffs between runs)
+    pb_path = out_dir / "index.pb"
+    pb_path.write_bytes(
         gzip.compress(variant.SerializeToString(deterministic=True), mtime=0)
     )
 
-    # 2. index.json & index.min.json (يحافظ على صيغة Mihon v1 لو كانت list)
-    if isinstance(raw_json, list):
-        filtered_json = [
-            ext
-            for ext in raw_json
-            if ext.get("nsfw", 0) != 1
-            and (ext.get("pkg") in allowed_pkgs or ext.get("packageName") in allowed_pkgs)
-        ]
-        (out_dir / "index.json").write_text(
-            json.dumps(filtered_json, ensure_ascii=False, indent=2), encoding="utf-8"
+    # Re-parse written index.pb from disk to verify count, package set, and allowlist
+    recheck = index_pb2.Index()
+    with gzip.open(pb_path, "rb") as f:
+        recheck.ParseFromString(f.read())
+
+    recheck_exts = recheck.extensionList.extensions
+    recheck_pkgs = {ext.packageName for ext in recheck_exts}
+    if len(recheck_exts) != len(filtered):
+        raise SystemExit(
+            f"Verification failed for {pb_path}: count {len(recheck_exts)} != {len(filtered)}"
         )
-        (out_dir / "index.min.json").write_text(
-            json.dumps(filtered_json, separators=(",", ":"), ensure_ascii=False),
-            encoding="utf-8",
+    if recheck_pkgs != allowed_pkgs:
+        raise SystemExit(f"Verification failed for {pb_path}: package set mismatch")
+    leaks = [
+        ext.packageName
+        for ext in recheck_exts
+        if ext.contentWarning not in allowed_warnings
+    ]
+    if leaks:
+        raise SystemExit(
+            f"Verification failed for {pb_path}: disallowed entries leaked: {leaks}"
         )
-    else:
-        pb_json_str = json_format.MessageToJson(
-            variant,
-            preserving_proto_field_name=True,
-            always_print_fields_with_no_presence=False,
-        )
-        (out_dir / "index.json").write_text(pb_json_str, encoding="utf-8")
-        (out_dir / "index.min.json").write_text(
-            json.dumps(json.loads(pb_json_str), separators=(",", ":"), ensure_ascii=False),
-            encoding="utf-8",
-        )
+
+    # 2. index.json & index.min.json (v2 format + minified v2 copy)
+    pb_json_str = json_format.MessageToJson(
+        variant,
+        preserving_proto_field_name=True,
+        always_print_fields_with_no_presence=False,
+    )
+    (out_dir / "index.json").write_text(pb_json_str, encoding="utf-8")
+    (out_dir / "index.min.json").write_text(
+        json.dumps(json.loads(pb_json_str), separators=(",", ":"), ensure_ascii=False),
+        encoding="utf-8",
+    )
 
     # 3. index.html
     lines = [
@@ -102,50 +122,54 @@ def write_variant(
     return len(filtered)
 
 
-with gzip.open(REPO_DIR / "index.pb", "rb") as f:
-    source_index = index_pb2.Index()
-    source_index.ParseFromString(f.read())
+def main() -> None:
+    with gzip.open(REPO_DIR / "index.pb", "rb") as f:
+        source_index = index_pb2.Index()
+        source_index.ParseFromString(f.read())
 
-raw_json_data = json.loads((REPO_DIR / "index.json").read_text(encoding="utf-8"))
-total_before = len(source_index.extensionList.extensions)
+    total_before = len(source_index.extensionList.extensions)
 
-# النسخة العادية: تحذف NSFW الصرف فقط وتبقي MIXED
-std_count = write_variant(
-    out_dir=REPO_DIR,
-    base_index=source_index,
-    raw_json=raw_json_data,
-    excluded_warnings={index_pb2.CONTENT_WARNING_NSFW},
-    repo_name="Extensions No NSFW",
-    index_v2_url=f"{BASE_RAW_URL}/index.pb",
-)
+    std_count = write_variant(
+        out_dir=REPO_DIR,
+        base_index=source_index,
+        allowed_warnings=ALLOWED_STANDARD,
+        repo_name="Extensions No NSFW",
+        badge_label="NF",
+        index_v2_url=f"{BASE_RAW_URL}/index.pb",
+    )
 
-# النسخة الصارمة: تحذف NSFW + MIXED
-strict_count = write_variant(
-    out_dir=STRICT_DIR,
-    base_index=source_index,
-    raw_json=raw_json_data,
-    excluded_warnings={
-        index_pb2.CONTENT_WARNING_NSFW,
-        index_pb2.CONTENT_WARNING_MIXED,
-    },
-    repo_name="Extensions No NSFW (Strict)",
-    index_v2_url=f"{BASE_RAW_URL}/strict/index.pb",
-)
-stats = {
-    "total": total_before,
-    "standard": std_count,
-    "strict": strict_count,
-    "removed_standard": total_before - std_count,
-    "removed_strict": total_before - strict_count,
-}
-(REPO_DIR / "stats.json").write_text(
-    json.dumps(stats, indent=2), encoding="utf-8"
-)
-if std_count == 0 or strict_count == 0:
-    raise SystemExit("Safety stop: filtered extension list is empty!")
+    strict_count = write_variant(
+        out_dir=STRICT_DIR,
+        base_index=source_index,
+        allowed_warnings=ALLOWED_STRICT,
+        repo_name="Extensions No NSFW (Strict)",
+        badge_label="NFS",
+        index_v2_url=f"{BASE_RAW_URL}/strict/index.pb",
+    )
 
-if total_before - std_count == 0:
-    raise SystemExit("Safety stop: 0 NSFW extensions removed — upstream schema may have changed!")
-print(f"Total upstream   : {total_before}")
-print(f"Standard (noNSFW): {std_count} (removed {total_before - std_count})")
-print(f"Strict (safeOnly): {strict_count} (removed {total_before - strict_count})")
+    stats = {
+        "total": total_before,
+        "standard": std_count,
+        "strict": strict_count,
+        "removed_standard": total_before - std_count,
+        "removed_strict": total_before - strict_count,
+    }
+    (REPO_DIR / "stats.json").write_text(
+        json.dumps(stats, indent=2), encoding="utf-8"
+    )
+
+    if std_count == 0 or strict_count == 0:
+        raise SystemExit("Safety stop: filtered extension list is empty!")
+
+    if total_before - std_count == 0:
+        raise SystemExit(
+            "Safety stop: 0 NSFW extensions removed — upstream schema may have changed!"
+        )
+
+    print(f"Total upstream   : {total_before}")
+    print(f"Standard (noNSFW): {std_count} (removed {total_before - std_count})")
+    print(f"Strict (safeOnly): {strict_count} (removed {total_before - strict_count})")
+
+
+if __name__ == "__main__":
+    main()

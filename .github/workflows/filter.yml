@@ -3,14 +3,18 @@ name: Update & filter extensions repo (no NSFW)
 on:
   workflow_dispatch:
   schedule:
-    - cron: "12/30 * * * *"
+    - cron: "17 * * * *"
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: update-extensions-repo
   cancel-in-progress: false
+
+env:
+  PYTHONDONTWRITEBYTECODE: "1"
 
 jobs:
   update_filter:
@@ -27,15 +31,16 @@ jobs:
       - name: Fetch upstream repo
         run: |
           git remote add upstream https://github.com/keiyoushi/extensions.git || true
-          git fetch upstream repo
+          git fetch --no-tags upstream repo
 
       - name: Update selected files from upstream (sync)
         run: |
-          for f in index.html index.json index.min.json index.pb repo.json release-assets.json; do
-            if git cat-file -e "upstream/repo:$f" 2>/dev/null; then
-              git checkout upstream/repo -- "$f"
-            fi
+          set -e
+          for f in index.json index.pb; do
+            git checkout upstream/repo -- "$f"
+            git diff --quiet upstream/repo -- "$f"
           done
+          rm -f release-assets.json
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -50,33 +55,43 @@ jobs:
         run: |
           python .github/workflows/scripts/filter_pb.py
 
-      - name: Sanity check filtered output
+      - name: Verify filtered output
         run: |
-          test -s index.pb
-          test -s index.json
-          python -c "
-          import json, os
-          json_size = os.path.getsize('index.json')
-          pb_size = os.path.getsize('index.pb')
-          data = json.load(open('index.json', encoding='utf-8'))
-          print(f'index.json={json_size}B, index.pb={pb_size}B, type={type(data).__name__}, keys={list(data.keys()) if isinstance(data, dict) else len(data)}')
-          assert json_size > 100000, f'index.json too small: {json_size} bytes'
-          assert pb_size > 10000, f'index.pb too small: {pb_size} bytes'
-          "
+          python .github/workflows/scripts/verify_filter.py
 
       - name: Commit & push changes
         run: |
           set -e
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in index.html index.json index.min.json index.pb repo.json release-assets.json stats.json strict/; do
-            if [ -e "$f" ]; then
-              git add "$f"
-            fi
-          done
+          git add -A
           if git diff --cached --quiet; then
             echo "No changes to commit."
             exit 0
           fi
           git commit -m "Update extensions & filter NSFW (standard + strict)"
-          git push origin HEAD:${{ github.ref_name }}
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+
+      - name: Report failure issue
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          RUN_URL="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          gh label create filter-failure --color B60205 --description "Automated filter workflow failure" --force || true
+          ISSUE_NUM=$(gh issue list --label filter-failure --state open --json number --jq '.[0].number // empty')
+          if [ -n "$ISSUE_NUM" ]; then
+            gh issue comment "$ISSUE_NUM" --body "Filter workflow failed again: $RUN_URL"
+          else
+            gh issue create --title "Filter workflow failed" --label filter-failure --body "Filter workflow failed: $RUN_URL"
+          fi
+
+      - name: Close failure issue on success
+        if: success()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          RUN_URL="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          for ISSUE_NUM in $(gh issue list --label filter-failure --state open --json number --jq '.[].number'); do
+            gh issue close "$ISSUE_NUM" --comment "Resolved by successful run: $RUN_URL"
+          done
