@@ -6034,6 +6034,27 @@
         ]
       },
       {
+        "name": "Novatoon",
+        "packageName": "eu.kanade.tachiyomi.extension.en.novatoon",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/80bf780/tachiyomi-en.novatoon-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/novatoon/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/80bf780/tachiyomi-en.novatoon-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "3254222168243176446",
+            "name": "Novatoon",
+            "language": "en",
+            "homeUrl": "https://novatoon.com"
+          }
+        ]
+      },
+      {
         "name": "Nuvia Toon",
         "packageName": "eu.kanade.tachiyomi.extension.en.nuviatoon",
         "resources": {
