@@ -1974,13 +1974,13 @@
         "name": "MangaToon (Limited)",
         "packageName": "eu.kanade.tachiyomi.extension.all.mangatoon",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-0/tachiyomi-all.mangatoon-v1.6.4.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/6f3cd49/tachiyomi-all.mangatoon-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/mangatoon/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-0/tachiyomi-all.mangatoon-v1.6.4.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/6f3cd49/tachiyomi-all.mangatoon-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2023,13 +2023,31 @@
             "id": "6666752184827525866",
             "name": "MangaToon (Limited)",
             "language": "fr",
-            "homeUrl": "https://mangatoon.mobi"
+            "homeUrl": "https://fr.mangatoon.mobi"
           },
           {
             "id": "2064722193112934135",
             "name": "MangaToon (Limited)",
             "language": "pt-BR",
             "homeUrl": "https://mangatoon.mobi"
+          },
+          {
+            "id": "4706687003046516958",
+            "name": "MangaToon (Limited)",
+            "language": "de",
+            "homeUrl": "https://de.mangatoon.mobi"
+          },
+          {
+            "id": "7748524994060137787",
+            "name": "MangaToon (Limited)",
+            "language": "it",
+            "homeUrl": "https://it.mangatoon.mobi"
+          },
+          {
+            "id": "1468518519731863485",
+            "name": "MangaToon (Limited)",
+            "language": "ar",
+            "homeUrl": "https://ar.mangatoon.mobi"
           }
         ]
       },
@@ -3069,20 +3087,20 @@
         "name": "EShadow",
         "packageName": "eu.kanade.tachiyomi.extension.ar.eshadow",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-0/tachiyomi-ar.eshadow-v1.6.2.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/6f3cd49/tachiyomi-ar.eshadow-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/eshadow/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-0/tachiyomi-ar.eshadow-v1.6.2.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/6f3cd49/tachiyomi-ar.eshadow-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "8617573161604126293",
             "name": "EShadow",
             "language": "ar",
-            "homeUrl": "https://eshadow.net"
+            "homeUrl": "https://shadowss.net"
           }
         ]
       },
@@ -3790,13 +3808,13 @@
         "name": "Manga Tube",
         "packageName": "eu.kanade.tachiyomi.extension.de.mangatube",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-0/tachiyomi-de.mangatube-v1.6.2.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/6f3cd49/tachiyomi-de.mangatube-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/de/mangatube/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-0/tachiyomi-de.mangatube-v1.6.2.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/6f3cd49/tachiyomi-de.mangatube-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -12956,6 +12974,27 @@
         ]
       },
       {
+        "name": "Flores Scans",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.floresscans",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/6f3cd49/tachiyomi-tr.floresscans-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/tr/floresscans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/6f3cd49/tachiyomi-tr.floresscans-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "3543657642537159072",
+            "name": "Flores Scans",
+            "language": "tr",
+            "homeUrl": "https://floresscans.com"
+          }
+        ]
+      },
+      {
         "name": "gafeland",
         "packageName": "eu.kanade.tachiyomi.extension.tr.gafeland",
         "resources": {
@@ -13001,13 +13040,13 @@
         "name": "G\u00f6lge Bah\u00e7esi",
         "packageName": "eu.kanade.tachiyomi.extension.tr.golgebahcesi",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/216ab6d/tachiyomi-tr.golgebahcesi-v1.6.4.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/6f3cd49/tachiyomi-tr.golgebahcesi-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/tr/golgebahcesi/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/216ab6d/tachiyomi-tr.golgebahcesi-v1.6.4.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/6f3cd49/tachiyomi-tr.golgebahcesi-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -13393,6 +13432,27 @@
             "name": "Merlin Scans",
             "language": "tr",
             "homeUrl": "https://merlintoon.net"
+          }
+        ]
+      },
+      {
+        "name": "Merlin Shoujo",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.merlinshoujo",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/6f3cd49/tachiyomi-tr.merlinshoujo-v1.6.31.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/tr/merlinshoujo/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/6f3cd49/tachiyomi-tr.merlinshoujo-v1.6.31.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106031",
+        "versionName": "1.6.31",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1299870075510457006",
+            "name": "Merlin Shoujo",
+            "language": "tr",
+            "homeUrl": "https://merlinshoujo.com"
           }
         ]
       },
