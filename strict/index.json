@@ -11547,6 +11547,27 @@
         ]
       },
       {
+        "name": "Wanpanman",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.wanpanman",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0d27d37/tachiyomi-ja.wanpanman-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/wanpanman/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0d27d37/tachiyomi-ja.wanpanman-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "4511633211886190799",
+            "name": "\u30ef\u30f3\u30d1\u30f3\u30de\u30f3",
+            "language": "ja",
+            "homeUrl": "http://galaxyheavyblow.web.fc2.com"
+          }
+        ]
+      },
+      {
         "name": "Young Jump+",
         "packageName": "eu.kanade.tachiyomi.extension.ja.ynjn",
         "resources": {
@@ -13096,27 +13117,6 @@
             "name": "Hayalistic",
             "language": "tr",
             "homeUrl": "https://hayalistic.online"
-          }
-        ]
-      },
-      {
-        "name": "Kairatoon",
-        "packageName": "eu.kanade.tachiyomi.extension.tr.kairatoon",
-        "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-3/tachiyomi-tr.kairatoon-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/tr/kairatoon/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-3/tachiyomi-tr.kairatoon-v1.6.2.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
-        "contentWarning": "CONTENT_WARNING_SAFE",
-        "sources": [
-          {
-            "id": "3759878972130438558",
-            "name": "Kairatoon",
-            "language": "tr",
-            "homeUrl": "https://kairatoon.net"
           }
         ]
       },
@@ -14872,6 +14872,27 @@
             "name": "\u55b5\u8da3\u6f2b\u753b",
             "language": "zh",
             "homeUrl": "https://www.miaoqumh.org"
+          }
+        ]
+      },
+      {
+        "name": "Mkzhan",
+        "packageName": "eu.kanade.tachiyomi.extension.zh.mkzhan",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0d27d37/tachiyomi-zh.mkzhan-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/zh/mkzhan/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0d27d37/tachiyomi-zh.mkzhan-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "5982846831336031937",
+            "name": "\u6f2b\u5ba2\u6808",
+            "language": "zh",
+            "homeUrl": "https://www.mkzhan.com"
           }
         ]
       },
