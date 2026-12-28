@@ -2511,6 +2511,75 @@
         ]
       },
       {
+        "name": "Pratilipi Comics",
+        "packageName": "eu.kanade.tachiyomi.extension.all.pratilipicomics",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-all.pratilipicomics-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/pratilipicomics/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-all.pratilipicomics-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "5112988955482516185",
+            "name": "Pratilipi Comics",
+            "language": "hi",
+            "homeUrl": "https://pratilipicomics.com"
+          },
+          {
+            "id": "3754657473776987470",
+            "name": "Pratilipi Comics",
+            "language": "en",
+            "homeUrl": "https://pratilipicomics.com"
+          },
+          {
+            "id": "3981875838666564765",
+            "name": "Pratilipi Comics",
+            "language": "mr",
+            "homeUrl": "https://pratilipicomics.com"
+          },
+          {
+            "id": "9212102179628781865",
+            "name": "Pratilipi Comics",
+            "language": "ta",
+            "homeUrl": "https://pratilipicomics.com"
+          },
+          {
+            "id": "1701510922719247909",
+            "name": "Pratilipi Comics",
+            "language": "te",
+            "homeUrl": "https://pratilipicomics.com"
+          },
+          {
+            "id": "1840525682337374166",
+            "name": "Pratilipi Comics",
+            "language": "gu",
+            "homeUrl": "https://pratilipicomics.com"
+          },
+          {
+            "id": "5701665006603005373",
+            "name": "Pratilipi Comics",
+            "language": "bn",
+            "homeUrl": "https://pratilipicomics.com"
+          },
+          {
+            "id": "2627258084455460360",
+            "name": "Pratilipi Comics",
+            "language": "kn",
+            "homeUrl": "https://pratilipicomics.com"
+          },
+          {
+            "id": "5028031817559266795",
+            "name": "Pratilipi Comics",
+            "language": "ml",
+            "homeUrl": "https://pratilipicomics.com"
+          }
+        ]
+      },
+      {
         "name": "Project Suki",
         "packageName": "eu.kanade.tachiyomi.extension.all.projectsuki",
         "resources": {
@@ -2922,13 +2991,13 @@
         "name": "YSK Comics",
         "packageName": "eu.kanade.tachiyomi.extension.all.yskcomics",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-0/tachiyomi-all.yskcomics-v1.6.4.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-all.yskcomics-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/yskcomics/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-0/tachiyomi-all.yskcomics-v1.6.4.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-all.yskcomics-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4314,27 +4383,6 @@
             "name": "Bakkin Self-hosted",
             "language": "en",
             "homeUrl": "http://127.0.0.1/"
-          }
-        ]
-      },
-      {
-        "name": "BatCave",
-        "packageName": "eu.kanade.tachiyomi.extension.en.batcave",
-        "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-0/tachiyomi-en.batcave-v1.6.14.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/batcave/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-0/tachiyomi-en.batcave-v1.6.14.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106014",
-        "versionName": "1.6.14",
-        "contentWarning": "CONTENT_WARNING_SAFE",
-        "sources": [
-          {
-            "id": "7422099479605463706",
-            "name": "BatCave",
-            "language": "en",
-            "homeUrl": "https://batcave.biz"
           }
         ]
       },
@@ -13721,13 +13769,13 @@
         "name": "Merlin Shoujo",
         "packageName": "eu.kanade.tachiyomi.extension.tr.merlinshoujo",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/1284757-1/tachiyomi-tr.merlinshoujo-v1.6.31.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-tr.merlinshoujo-v1.6.32.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/tr/merlinshoujo/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/1284757-1/tachiyomi-tr.merlinshoujo-v1.6.31.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-tr.merlinshoujo-v1.6.32.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106031",
-        "versionName": "1.6.31",
+        "versionCode": "106032",
+        "versionName": "1.6.32",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -13735,6 +13783,27 @@
             "name": "Merlin Shoujo",
             "language": "tr",
             "homeUrl": "https://merlinshoujo.com"
+          }
+        ]
+      },
+      {
+        "name": "NabiManga",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.nabimanga",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-tr.nabimanga-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/tr/nabimanga/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-tr.nabimanga-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "5482001737512782358",
+            "name": "NabiManga",
+            "language": "tr",
+            "homeUrl": "https://nabimanga.com"
           }
         ]
       },
@@ -14561,13 +14630,13 @@
         "name": "TheGioiTruyen",
         "packageName": "eu.kanade.tachiyomi.extension.vi.thegioitruyen",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-3/tachiyomi-vi.thegioitruyen-v1.6.1.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-vi.thegioitruyen-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/vi/thegioitruyen/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-3/tachiyomi-vi.thegioitruyen-v1.6.1.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-vi.thegioitruyen-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
