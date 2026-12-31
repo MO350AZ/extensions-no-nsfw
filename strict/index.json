@@ -4579,13 +4579,13 @@
         "name": "ComicHubFree",
         "packageName": "eu.kanade.tachiyomi.extension.en.comichubfree",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-0/tachiyomi-en.comichubfree-v1.6.2.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/de7742e/tachiyomi-en.comichubfree-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/comichubfree/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-0/tachiyomi-en.comichubfree-v1.6.2.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/de7742e/tachiyomi-en.comichubfree-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -9499,9 +9499,9 @@
         "name": "BacaKomik",
         "packageName": "eu.kanade.tachiyomi.extension.id.bacakomik",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-1/tachiyomi-id.bacakomik-v1.6.7.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/de7742e/tachiyomi-id.bacakomik-v1.6.7.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/bacakomik/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-1/tachiyomi-id.bacakomik-v1.6.7.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/de7742e/tachiyomi-id.bacakomik-v1.6.7.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106007",
@@ -9583,13 +9583,13 @@
         "name": "VoraToon",
         "packageName": "eu.kanade.tachiyomi.extension.id.komikcast",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-1/tachiyomi-id.komikcast-v1.6.92.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/de7742e/tachiyomi-id.komikcast-v1.6.93.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/voratoon/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-1/tachiyomi-id.komikcast-v1.6.92.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/de7742e/tachiyomi-id.komikcast-v1.6.93.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106092",
-        "versionName": "1.6.92",
+        "versionCode": "106093",
+        "versionName": "1.6.93",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -10024,13 +10024,13 @@
         "name": "Softkomik",
         "packageName": "eu.kanade.tachiyomi.extension.id.softkomik",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/1dea1cc/tachiyomi-id.softkomik-v1.6.9.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/de7742e/tachiyomi-id.softkomik-v1.6.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/softkomik/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/1dea1cc/tachiyomi-id.softkomik-v1.6.9.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/de7742e/tachiyomi-id.softkomik-v1.6.10.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106009",
-        "versionName": "1.6.9",
+        "versionCode": "106010",
+        "versionName": "1.6.10",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -12631,9 +12631,9 @@
         "name": "InkStory",
         "packageName": "eu.kanade.tachiyomi.extension.ru.inkstory",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-2/tachiyomi-ru.inkstory-v1.6.11.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/de7742e/tachiyomi-ru.inkstory-v1.6.11.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ru/inkstory/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-2/tachiyomi-ru.inkstory-v1.6.11.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/de7742e/tachiyomi-ru.inkstory-v1.6.11.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106011",
