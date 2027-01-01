@@ -5482,20 +5482,20 @@
         "name": "Lagoon Scans",
         "packageName": "eu.kanade.tachiyomi.extension.en.lagoonscans",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-0/tachiyomi-en.lagoonscans-v1.6.4.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/a7ee475/tachiyomi-en.lagoonscans-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/lagoonscans/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-0/tachiyomi-en.lagoonscans-v1.6.4.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/a7ee475/tachiyomi-en.lagoonscans-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "7925933833035450162",
             "name": "Lagoon Scans",
             "language": "en",
-            "homeUrl": "https://lagoonscans.net"
+            "homeUrl": "https://lagoonscans.com"
           }
         ]
       },
@@ -9667,20 +9667,20 @@
         "name": "Komiku.com",
         "packageName": "eu.kanade.tachiyomi.extension.id.komikucom",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-1/tachiyomi-id.komikucom-v1.6.38.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/a7ee475/tachiyomi-id.komikucom-v1.6.39.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/komikucom/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-1/tachiyomi-id.komikucom-v1.6.38.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/a7ee475/tachiyomi-id.komikucom-v1.6.39.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106038",
-        "versionName": "1.6.38",
+        "versionCode": "106039",
+        "versionName": "1.6.39",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "8489420317813224728",
             "name": "Komiku.com",
             "language": "id",
-            "homeUrl": "https://01.komiku.asia"
+            "homeUrl": "https://02.komiku.asia"
           }
         ]
       },
@@ -10024,13 +10024,13 @@
         "name": "Softkomik",
         "packageName": "eu.kanade.tachiyomi.extension.id.softkomik",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/de7742e/tachiyomi-id.softkomik-v1.6.10.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/a7ee475/tachiyomi-id.softkomik-v1.6.11.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/softkomik/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/de7742e/tachiyomi-id.softkomik-v1.6.10.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/a7ee475/tachiyomi-id.softkomik-v1.6.11.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106010",
-        "versionName": "1.6.10",
+        "versionCode": "106011",
+        "versionName": "1.6.11",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
